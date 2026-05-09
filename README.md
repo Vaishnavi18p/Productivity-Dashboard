@@ -21,7 +21,7 @@ An anime-inspired productivity dashboard built using React and Tailwind CSS.
 
 ##  Live Demo
 
-Add your Vercel link here after deployment.
+https://productivity-dashboard-7mzpslsi4-vaishnavi18ps-projects.vercel.app/
 
 
 
